@@ -1,0 +1,927 @@
+<html lang="fr" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Peluche Saint‑Valentin — Dites “je t’aime”, sans mots</title>
+    <meta name="description" content="La peluche Saint‑Valentin: un cadeau tendre et mémorable pour votre moitié. Offre limitée jusqu’au 14 février. Livraison rapide, paiement sécurisé.">
+    <meta name="color-scheme" content="light">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" sizes="32x32" href="pel.png">
+    <link rel="shortcut icon" href="pel.png">
+    <link rel="stylesheet" href="assets/css/hearts.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+
+
+    <script defer="" src="https://code.iconify.design/iconify-icon/2.0.0/iconify-icon.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+      h1, h2, h3  {
+        font-family: 'Playfair Display', serif;
+        font-weight: 700;
+        letter-spacing: 1px;
+        line-height: 1.2;
+        text-transform: capitalize;
+      }
+      /* Chrome, Edge, Safari */
+      ::-webkit-scrollbar {
+        width: 0px;
+        background: transparent;
+      }
+
+      /* Firefox */
+      html {
+        scrollbar-width: none;
+      }
+
+      .font-playfair {
+        font-family: 'Playfair Display', serif;
+        font-weight: 700;
+        letter-spacing: 1px;
+        line-height: 1.2;
+        text-transform: capitalize;
+      }
+
+      .font-inter {
+        font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      }
+    </style>
+
+  <head>
+    <body class="antialiased bg-[#F5F5F5] text-neutral-900 selection:bg-[#FF69B4]/30" style="font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, Apple Color Emoji, Segoe UI Emoji;">
+      <canvas id="hearts-canvas"></canvas>
+      <!-- Header -->
+      <header class="sticky top-0 z-40 backdrop-blur bg-white/70 border-b border-neutral-200/60">
+        <div class="max-w-7xl mx-auto flex items-center justify-between px-6 lg:px-8 py-4">
+          <a href="#" class="inline-flex items-center gap-2" aria-label="Accueil">
+            <img 
+              src="logo.jpg"
+              alt="Logo Amor Peluche"
+              class="h-9 w-9 rounded-full object-cover"
+            />
+            <span class="sr-only">Amor</span>
+          </a>
+
+          <nav class="hidden md:flex items-center gap-2 text-sm">
+            <a href="#pourquoi"
+              class="relative px-2 py-1 text-neutral-600 hover:text-black transition-colors duration-200
+                      after:absolute after:left-1/2 after:-bottom-1 after:h-[3px] after:w-0
+                      after:-translate-x-1/2 after:rounded-full after:bg-red-500
+                      after:transition-all after:duration-300 after:ease-out
+                      hover:after:w-full">
+              Pourquoi
+            </a>
+
+            <a href="#presentation"
+              class="relative px-2 py-1 text-neutral-600 hover:text-black transition-colors duration-200
+                      after:absolute after:left-1/2 after:-bottom-1 after:h-[3px] after:w-0
+                      after:-translate-x-1/2 after:rounded-full after:bg-red-500
+                      after:transition-all after:duration-300 after:ease-out
+                      hover:after:w-full">
+              La peluche
+            </a>
+
+            <a href="#benefices"
+              class="relative px-2 py-1 text-neutral-600 hover:text-black transition-colors duration-200
+                      after:absolute after:left-1/2 after:-bottom-1 after:h-[3px] after:w-0
+                      after:-translate-x-1/2 after:rounded-full after:bg-red-500
+                      after:transition-all after:duration-300 after:ease-out
+                      hover:after:w-full">
+              Émotion
+            </a>
+
+            <a href="#offre"
+              class="relative px-2 py-1 text-neutral-600 hover:text-black transition-colors duration-200
+                      after:absolute after:left-1/2 after:-bottom-1 after:h-[3px] after:w-0
+                      after:-translate-x-1/2 after:rounded-full after:bg-red-500
+                      after:transition-all after:duration-300 after:ease-out
+                      hover:after:w-full">
+              Offre
+            </a>
+
+            <a href="#avis"
+              class="relative px-2 py-1 text-neutral-600 hover:text-black transition-colors duration-200
+                      after:absolute after:left-1/2 after:-bottom-1 after:h-[3px] after:w-0
+                      after:-translate-x-1/2 after:rounded-full after:bg-red-500
+                      after:transition-all after:duration-300 after:ease-out
+                      hover:after:w-full">
+              Avis
+            </a>
+          </nav>
+
+          <button id="musicToggle"
+            class=" md:inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#FF0000] via-[#FF1493] to-[#FF69B4] text-white px-5 py-2.5 text-sm font-medium shadow-sm hover:shadow transition-all">
+            Écouter la musique
+          </button>
+
+          <audio id="bgMusic" loop>
+            <source src="assets/music/perfect.mp3" type="audio/mpeg">
+          </audio>
+          <a href="#offre" class="hidden md:inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#FF0000] via-[#FF1493] to-[#FF69B4] text-white px-5 py-2.5 text-sm font-medium shadow-sm hover:shadow transition-all">
+            <iconify-icon icon="solar:heart-linear" style="font-size: 1.125rem;" stroke-width="1.5"></iconify-icon>
+            Offrir maintenant
+          </a>
+
+          
+        </div>
+      </header>
+
+      <!-- Hero -->
+      <section class="relative overflow-hidden">
+        <div class="absolute inset-0 -z-10 opacity-20">
+          <div class="absolute -top-24 -right-16 h-64 w-64 rounded-full blur-3xl bg-[#FF69B4]"></div>
+          <div class="absolute top-40 -left-10 h-72 w-72 rounded-full blur-3xl bg-[#FF1493]"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 pt-16 pb-10 md:pt-20 md:pb-16 grid lg:grid-cols-2 gap-10 md:gap-16 items-center">
+          <div>
+            <div class="inline-flex items-center gap-2 rounded-full border border-[#FF1493]/30 bg-white/70 px-3 py-1 text-xs text-[#DC143C]">
+              <span class="inline-flex h-2.5 w-2.5 rounded-full bg-[#FF1493]"></span>
+              Édition limitée Saint‑Valentin
+            </div>
+            <h1 class="mt-4 text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight text-neutral-900">
+              La peluche qui dit “je t’aime”, sans mots.
+            </h1>
+            <p class="mt-4 text-base sm:text-lg text-neutral-600">
+              Un geste tendre, une présence réconfortante, un souvenir qui reste. Offrez un moment qui compte vraiment, à la personne qui compte pour vous.
+            </p>
+            <div class="mt-6 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+              <a href="#offre" class="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#FF0000] via-[#FF1493] to-[#FF69B4] text-white px-6 py-3 text-sm font-medium shadow-sm hover:shadow transition-all">
+                <iconify-icon icon="solar:gift-linear" style="font-size: 1.125rem;" stroke-width="1.5"></iconify-icon>
+                Offrir maintenant
+              </a>
+              <a href="#pourquoi" class="inline-flex items-center justify-center gap-2 rounded-full bg-white text-neutral-900 px-6 py-3 text-sm font-medium border border-neutral-200 hover:border-[#FF69B4]/50 hover:text-[#DC143C] transition-colors">
+                <iconify-icon icon="solar:heart-linear" style="font-size: 1rem;" stroke-width="1.5"></iconify-icon>
+                Pourquoi elle plaît
+              </a>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-4 text-xs text-neutral-600">
+              <div class="inline-flex items-center gap-2">
+                <i
+                  class="fa-solid fa-truck-fast text-[#DC143C]"
+                  style="font-size: 1rem;">
+                </i>
+                Livraison 48h
+              </div>
+              <div class="inline-flex items-center gap-2">
+                <i
+                  class="fa-solid fa-shield text-[#DC143C]"
+                  style="font-size: 1rem;">
+                </i>
+                Paiement sécurisé
+              </div>
+              <div class="inline-flex items-center gap-2">
+                <i
+                  class="fa-solid fa-rotate-right text-[#DC143C]"
+                  style="font-size: 1rem;">
+                </i>
+                Retours 30 jours
+              </div>
+            
+            </div>
+          </div>
+
+          <!-- Product Display -->
+          <div class="relative">
+            <div class="relative rounded-3xl bg-gradient-to-br from-white to-[#F5F5F5] p-6 shadow-sm border border-neutral-200">
+              <div class="aspect-square rounded-2xl bg-gradient-to-br from-[#FFEEEE] via-[#FFD6E9] to-[#FFF] flex items-center justify-center relative overflow-hidden">
+                <!-- Soft glow -->
+                <div class="absolute inset-0 bg-gradient-to-tr from-[#FF0000]/10 via-[#FF1493]/10 to-transparent"></div>
+                <!-- Minimal plush mock -->
+                <div id="plush-wrapper" class="relative
+         h-[260px] w-[260px]
+         sm:h-[320px] sm:w-[320px]
+         md:h-[380px] md:w-[380px]
+         lg:h-[450px] lg:w-[450px]
+         flex items-center justify-center">
+                <!-- Image floutée -->
+                <img
+                  id="plush-image"
+                  src="pel.png"
+                  alt="Peluche"
+                  class="h-full w-full object-contain blur-xl transition-all duration-700"
+                >
+
+
+                <!-- Overlay question -->
+                <div
+                  id="plush-overlay"
+                  class="absolute inset-0 bg-black/20 backdrop-blur-md flex flex-col items-center justify-center gap-6 text-center rounded-md">
+
+                  <p class="font-playfair text-lg sm:text-xl md:text-2xl text-neutral-900 px-4">
+                    Veux-tu me voir ?
+                  </p>
+
+                  <div class="flex flex-col sm:flex-row gap-3 sm:gap-4 w-full px-4 sm:px-0"">
+                    <button class="reveal-btn w-full sm:w-auto px-5 py-2 rounded-full bg-pink-500 text-white text-sm font-inter font-medium hover:scale-105 transition">
+                      Forcément
+                    </button>
+                    <button class="reveal-btn w-full sm:w-auto gap-2 rounded-full text-neutral-900 px-6 py-3 text-sm font-inter font-medium border border-neutral-200 hover:border-black/50 hover:text-white hover:scale-105">
+                      Oui, je veux bien
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Countdown -->
+                <div
+                  id="countdown-overlay"
+                  class="absolute inset-0 hidden items-center justify-center bg-black/20 backdrop-blur-md">
+                  <div
+                    id="countdown-number"
+                    class="h-24 w-24 rounded-full border-4 border-pink-500 flex items-center justify-center
+                          text-4xl font-bold text-pink-600 animate-pulse">
+                    5
+                  </div>
+                </div>
+
+              </div>
+
+                <!-- Floating hearts -->
+                <iconify-icon icon="solar:heart-linear" class="absolute top-6 left-6 text-[#FF69B4]/70" style="font-size: 1.5rem;" stroke-width="1.5"></iconify-icon>
+                <iconify-icon icon="solar:heart-linear" class="absolute bottom-8 right-8 text-[#FF1493]/80" style="font-size: 1.75rem;" stroke-width="1.5"></iconify-icon>
+                <iconify-icon icon="solar:heart-linear" class="absolute top-10 right-1/4 text-[#DC143C]/70" style="font-size: 1.25rem;" stroke-width="1.5"></iconify-icon>
+                <iconify-icon icon="solar:heart-linear" class="absolute bottom-7 left-7 text-[#DC143C]/70" style="font-size: 1.55rem;" stroke-width="1.5"></iconify-icon>
+              </div>
+
+              <div class="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div class="rounded-xl border border-neutral-200 bg-white p-3 text-xs text-neutral-600">
+                  <div class="flex items-center gap-2 text-neutral-900 font-medium">
+                  <iconify-icon icon="picon:feather" class="text-[#FF0000]" style="font-size: 1.125rem;" stroke-width="1.5"></iconify-icon>
+                    Douceur extrême
+                  </div>
+                  <p class="mt-1">Toucher velours premium, moelleuse et rassurante.</p>
+                </div>
+                <div class="rounded-xl border border-neutral-200 bg-white p-3 text-xs text-neutral-600">
+                  <div class="flex items-center gap-2 text-neutral-900 font-medium">
+                    <iconify-icon icon="solar:heart-pulse-2-linear" class="text-[#FF0000]" style="font-size: 1.125rem;" stroke-width="1.5"></iconify-icon>
+                    Coeur brodé
+                  </div>
+                  <p class="mt-1">Symbole d’amour discret, couture soignée.</p>
+                </div>
+                <div class="rounded-xl border border-neutral-200 bg-white p-3 text-xs text-neutral-600">
+                  <div class="flex items-center gap-2 text-neutral-900 font-medium">
+                    <iconify-icon icon="solar:leaf-linear" class="text-[#DC143C]" style="font-size: 1.125rem;" stroke-width="1.5"></iconify-icon>
+                    Durable
+                  </div>
+                  <p class="mt-1">Matériaux responsables, conçue pour durer.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pourquoi offrir -->
+      <section id="pourquoi" class="max-w-7xl mx-auto px-6 lg:px-8 py-12 md:py-16">
+        <div class="max-w-2xl">
+          <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight">Pourquoi offrir cette peluche pour la Saint‑Valentin ?</h2>
+          <p class="mt-3 text-neutral-600">Parce qu’un “je t’aime” sincère se vit, se touche et se garde.</p>
+        </div>
+        <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div class="rounded-2xl border border-neutral-200 bg-white p-6">
+            <div class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#FF1493]/10 text-[#FF1493]">
+              <iconify-icon icon="solar:hand-heart-linear" style="font-size: 1.25rem;" stroke-width="1.5"></iconify-icon>
+            </div>
+            <h3 class="mt-3 text-xl font-semibold tracking-tight">Émotion instantanée</h3>
+            <p class="mt-2 text-sm text-neutral-600">Un cadeau qui déclenche le sourire et devient immédiatement un rituel de tendresse.</p>
+          </div>
+          <div class="rounded-2xl border border-neutral-200 bg-white p-6">
+            <div class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#FF1493]/10 text-[#FF1493]">
+              <iconify-icon icon="ant-design:message-outlined" style="font-size: 1.25rem;" stroke-width="1.5"></iconify-icon>
+            </div>
+            <h3 class="mt-3 text-xl font-semibold tracking-tight">Message clair</h3>
+            <p class="mt-2 text-sm text-neutral-600">Pas besoin de grands discours: elle dit l’essentiel, avec douceur et sincérité.</p>
+          </div>
+          <div class="rounded-2xl border border-neutral-200 bg-white p-6">
+            <div class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#FF1493]/10 text-[#FF1493]">
+              <iconify-icon icon="ion:infinite-outline" style="font-size: 1.25rem;" stroke-width="1.5"iconify-icon>
+            </div>
+            <h3 class="mt-3 text-xl font-semibold tracking-tight">Souvenir durable</h3>
+            <p class="mt-2 text-sm text-neutral-600">Elle reste bien après le 14 février—une présence douce au quotidien.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Présentation de la peluche -->
+      <section id="presentation" class="relative">
+        <div class="absolute inset-0 -z-10 pointer-events-none">
+          <div class="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#FF69B4]/40 to-transparent"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 py-12 md:py-16 grid lg:grid-cols-2 gap-10 items-center">
+          <div class="order-2 lg:order-1">
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight">La peluche, en détails</h2>
+            <ul class="mt-6 space-y-4">
+              <li class="flex items-start gap-3">
+                <iconify-icon icon="solar:check-circle-linear" class="mt-0.5 text-[#FF1493]" style="font-size: 1.25rem;" stroke-width="1.5"></iconify-icon>
+                <div>
+                  <p class="text-neutral-900 font-medium">Toucher velours ultra‑doux</p>
+                  <p class="text-sm text-neutral-600">Confort moelleux immédiat, idéal pour les câlins.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <iconify-icon icon="solar:heart-linear" class="mt-0.5 text-[#DC143C]" style="font-size: 1.25rem;" stroke-width="1.5"></iconify-icon>
+                <div>
+                  <p class="text-neutral-900 font-medium">Cœur brodé</p>
+                  <p class="text-sm text-neutral-600">Finition soignée, symbole discret d’un amour sincère.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <iconify-icon icon="solar:ribbon-linear" class="mt-0.5 text-[#FF0000]" style="font-size: 1.25rem;" stroke-width="1.5"></iconify-icon>
+                <div>
+                  <p class="text-neutral-900 font-medium">Ruban satiné</p>
+                  <p class="text-sm text-neutral-600">Détail élégant pour une présentation parfaite.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <iconify-icon icon="solar:ruler-linear" class="mt-0.5 text-[#FF1493]" style="font-size: 1.25rem;" stroke-width="1.5"></iconify-icon>
+                <div>
+                  <p class="text-neutral-900 font-medium">Taille idéale</p>
+                  <p class="text-sm text-neutral-600">Environ 25 cm: se glisse partout, toujours à portée de câlin.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <iconify-icon icon="solar:leaf-linear" class="mt-0.5 text-[#DC143C]" style="font-size: 1.25rem;" stroke-width="1.5"></iconify-icon>
+                <div>
+                  <p class="text-neutral-900 font-medium">Sûre et durable</p>
+                  <p class="text-sm text-neutral-600">Matériaux responsables, respect des normes européennes.</p>
+                </div>
+              </li>
+            </ul>
+            <div class="mt-6 inline-flex items-center gap-2 rounded-full border border-[#FF1493]/30 bg-white px-3 py-1 text-xs text-[#DC143C]">
+              Un seul produit, aucune variante — simplicité totale.
+            </div>
+          </div>
+          <div class="order-1 lg:order-2">
+            <div class="rounded-3xl border border-neutral-200 bg-white p-6 md:p-6">
+              <div class="aspect-[4/3] rounded-2xl bg-gradient-to-br from-[#FFF0F3] via-[#FFE5F2] to-[#FFFFFF] relative overflow-hidden flex justify-center items-start">
+                <!-- Image centrée en haut -->
+                <img class="h-72 w-72 mt-4 object-contain" src="pel.png" alt="">
+
+                <!-- Les cartes d'infos en bas -->
+                <div class="absolute bottom-4 left-4 right-4 grid grid-cols-3 gap-3">
+                  <div class="rounded-xl bg-white/80 border border-[#FF69B4]/30 p-3 backdrop-blur">
+                    <div class="text-xs text-pink-600">Texture</div>
+                    <div class="text-sm font-medium text-neutral-900">Velours doux</div>
+                  </div>
+                  <div class="rounded-xl bg-white/80 border border-[#FF1493]/30 p-3 backdrop-blur">
+                    <div class="text-xs text-pink-600">Cœur</div>
+                    <div class="text-sm font-medium text-neutral-900">Brodé rouge</div>
+                  </div>
+                  <div class="rounded-xl bg-white/80 border border-[#FF0000]/30 p-3 backdrop-blur">
+                    <div class="text-xs text-pink-600">Entretien</div>
+                    <div class="text-sm font-medium text-neutral-900">Lavage délicat</div>
+                  </div>
+                </div>
+
+                <!-- Badge "Coup de cœur" -->
+                <div class="absolute top-4 right-4 inline-flex items-center gap-2 rounded-full bg-white/80 border border-[#FF1493]/30 px-3 py-1 text-xs text-[#FF1493] backdrop-blur">
+                  <iconify-icon icon="solar:like-linear" style="font-size: 1rem;" stroke-width="1.5"></iconify-icon>
+                  Coup de cœur
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Bénéfices et valeur émotionnelle -->
+      <section id="benefices" class="max-w-7xl mx-auto px-6 lg:px-8 py-12 md:py-16">
+        <div class="max-w-2xl">
+          <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight">Plus qu’un objet: une émotion qui reste</h2>
+          <p class="mt-3 text-neutral-600">Chaque détail est pensé pour créer un ancrage affectif fort, avant, pendant et après l’instant de l’offrir.</p>
+        </div>
+        <div class="mt-8 grid md:grid-cols-3 gap-6">
+          <div class="rounded-2xl border border-neutral-200 bg-white p-6">
+            <div class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#FF69B4]/10 text-[#FF69B4]">
+              <iconify-icon icon="solar:alarm-linear" style="font-size: 1.25rem;" stroke-width="1.5"></iconify-icon>
+            </div>
+            <h3 class="mt-3 text-xl font-semibold tracking-tight">L’attente</h3>
+            <p class="mt-2 text-sm text-neutral-600">Un moment de surprise qui se prépare—l’anticipation crée déjà du bonheur.</p>
+          </div>
+          <div class="rounded-2xl border border-neutral-200 bg-white p-6">
+            <div class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#FF1493]/10 text-[#FF1493]">
+              <iconify-icon icon="iconoir:flash" style="font-size: 1.25rem;" stroke-width="1.5"></iconify-icon>
+            </div>
+            <h3 class="mt-3 text-xl font-semibold tracking-tight">L’instant</h3>
+            <p class="mt-2 text-sm text-neutral-600">Le câlin, le sourire, le regard—un concentré d’émotions vraies.</p>
+          </div>
+          <div class="rounded-2xl border border-neutral-200 bg-white p-6">
+            <div class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#DC143C]/10 text-[#DC143C]">
+              <iconify-icon icon="solar:calendar-linear" style="font-size: 1.25rem;" stroke-width="1.5"></iconify-icon>
+            </div>
+            <h3 class="mt-3 text-xl font-semibold tracking-tight">Le souvenir</h3>
+            <p class="mt-2 text-sm text-neutral-600">Chaque regard sur la peluche ravive l’émotion du 14 février, encore et encore.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Prix et Offre -->
+      <section id="offre" class="relative">
+        <div class="absolute inset-0 -z-10">
+          <div class="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#FF1493]/40 to-transparent"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 py-12 md:py-16">
+          <div class="grid lg:grid-cols-2 gap-8 items-start">
+            <div class="rounded-3xl border border-neutral-200 bg-white p-6 md:p-8">
+              <div class="flex items-center justify-between gap-3">
+                <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">Offre Saint‑Valentin</h2>
+                <span class="inline-flex items-center gap-2 rounded-full bg-[#FF0000]/10 text-[#FF0000] px-3 py-1 text-xs">
+                  <iconify-icon icon="solar:discount-linear" style="font-size: 1rem;" stroke-width="1.5"></iconify-icon>
+                  -40% jusqu’au 14/02
+                </span>
+              </div>
+              <div class="mt-4 flex items-end gap-3">
+                <div class  ="text-4xl font-semibold tracking-tight text-neutral-900" id="price-main">15 000 FCFA</div>
+                <div class="text-sm text-neutral-500 line-through">25 000 FCFA</div>
+                <div class="text-xs text-[#DC143C]">TTC</div>
+              </div>
+              <div class="mt-4 inline-flex items-center gap-2 rounded-full border border-[#FF1493]/30 bg-white px-3 py-1 text-xs text-[#DC143C]">
+                <iconify-icon icon="solar:clock-circle-linear" style="font-size: 1rem;" stroke-width="1.5"></iconify-icon>
+                Se termine dans <span id="countdown" class="font-medium text-neutral-900 ml-1" aria-live="polite">—</span>
+              </div>
+
+              <div class="mt-6 grid sm:grid-cols-[1fr_auto] gap-4 items-end">
+                <div>
+                  <label for="qty" class="block text-sm text-neutral-700 mb-2">Quantité</label>
+                  <div class="inline-flex items-center rounded-full border border-neutral-200 bg-white overflow-hidden">
+                    <button id="minus" class="h-10 w-10 text-neutral-900 hover:text-[#DC143C] cursor-pointer disabled:opacity-50" aria-label="Diminuer">
+                      <iconify-icon icon="line-md:minus" style="font-size: 1.25rem;" stroke-width="1.5"></iconify-icon>
+                    </button>
+                    <input id="qty" type="text" value="1" readonly="" class="h-10 w-12 text-center text-neutral-900 font-medium focus:outline-none">
+                    <button id="plus" class="h-10 w-10 text-neutral-700 hover:text-[#DC143C]" aria-label="Augmenter">
+                      <iconify-icon icon="line-md:plus" style="font-size: 1.25rem;" stroke-width="1.5"></iconify-icon>
+                    </button>
+                  </div>
+                  <p class="mt-2 text-xs text-neutral-600">Livraison offerte dès 2 peluches.</p>
+                </div>
+
+                <p id="dynamicText" class="mt-5 text-lg sm:text-xl font-semibold text-pink-600 text-center max-w-xs mx-auto">
+                  Offrez-lui un câlin inoubliable...
+                </p>
+
+
+
+                <button id="cta-offer" class="glow-btn inline-flex justify-center items-center gap-2 rounded-full text-white px-6 py-3 text-sm font-medium shadow-sm hover:shadow transition-all">
+                  <iconify-icon icon="solar:bag-heart-linear" style="font-size: 1.125rem;" stroke-width="1.5"></iconify-icon>
+                  Offrir maintenant
+                </button>
+              </div>
+
+              <div class="mt-6 grid sm:grid-cols-3 gap-4 text-xs">
+                <div class="flex items-center gap-2 rounded-xl border border-neutral-200 bg-white p-3">
+                  <iconify-icon icon="solar:shield-check-linear" class="text-[#DC143C]" style="font-size: 1.125rem;" stroke-width="1.5"></iconify-icon>
+                  Paiement sécurisé
+                </div>
+                <div class="flex items-center gap-2 rounded-xl border border-neutral-200 bg-white p-3">
+                  <iconify-icon icon="mdi:truck-fast" class="text-[#DC143C]" style="font-size: 1.125rem;" stroke-width="1.5"></iconify-icon>
+                  Expédition 24h
+                </div>
+                <div class="flex items-center gap-2 rounded-xl border border-neutral-200 bg-white p-3">
+                  <iconify-icon icon="ic:baseline-rotate-right" class="text-[#DC143C]" style="font-size: 1.125rem;" stroke-width="1.5"></iconify-icon>
+                  Retours 30 jours
+                </div>
+              </div>
+            </div>
+
+            <!-- Image / Persuasion -->
+            <div class="rounded-3xl border border-neutral-200 bg-white p-6 md:p-8">
+              <div class="aspect-[4/3] rounded-2xl bg-gradient-to-r from-[#FFFBFC] via-[#FFF1F7] to-[#FFFFFF] p-6 flex flex-col justify-between">
+                <div>
+                  <h3 class="text-xl font-semibold tracking-tight">Ce que vous offrez réellement</h3>
+                  <ul class="mt-4 space-y-3 text-sm text-neutral-700">
+                    <li class="flex items-start gap-2">
+                      <iconify-icon icon="solar:heart-linear" class="mt-0.5 text-[#FF1493]" style="font-size: 1.125rem;" stroke-width="1.5"></iconify-icon>
+                      Un moment fort et tendre, gravé dans vos souvenirs.
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <iconify-icon icon="solar:hand-heart-linear" class="mt-0.5 text-[#FF1493]" style="font-size: 1.125rem;" stroke-width="1.5"></iconify-icon>
+                      Un réconfort quotidien quand vous n’êtes pas là.
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <iconify-icon icon="ion:infinite-outline" class="mt-0.5 text-[#FF1493]" style="font-size: 1.125rem;" stroke-width="1.5"></iconify-icon>
+                      Un symbole durable de votre amour.
+                    </li>
+                  </ul>
+                </div>
+                <div class="mt-4 flex flex-col items-center gap-2">
+                  <!-- Mini illustration -->
+                  <iconify-icon icon="solar:hand-heart-linear" style="font-size: 2rem; color:#FF1493;"></iconify-icon>
+                  
+                  <!-- Texte émotionnel -->
+                  <p class="text-sm text-neutral-600 text-center italic">
+                    “Chaque câlin avec Sweet Heart rappelle les moments les plus doux et sincères.”
+                  </p>
+                </div>
+                <div class="flex items-center justify-between text-sm">
+                  <div class="inline-flex items-center gap-2 rounded-full bg-white border border-[#FF1493]/30 px-3 py-1 text-[#FF1493]">
+                    <iconify-icon icon="solar:like-linear" style="font-size: 1rem;" stroke-width="1.5"></iconify-icon>
+                    Satisfait ou remboursé
+                  </div>
+                  <div class="text-neutral-500">Quantité limitée</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Réassurance -->
+      <section id="reassurance" class="max-w-7xl mx-auto px-6 lg:px-8 py-12 md:py-16">
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="rounded-2xl border border-neutral-200 bg-white p-5">
+            <div class="flex items-center gap-3">
+              <iconify-icon icon="solar:shield-check-linear" class="text-[#DC143C]" style="font-size: 1.25rem;" stroke-width="1.5"></iconify-icon>
+              <div>
+                <p class="text-sm font-medium">Paiement 100% sécurisé</p>
+                <p class="text-xs text-neutral-600">Chiffrement SSL et 3D Secure.</p>
+              </div>
+            </div>
+          </div>
+          <div class="rounded-2xl border border-neutral-200 bg-white p-5">
+            <div class="flex items-center gap-3">
+              <iconify-icon icon="mdi:truck-fast" class="text-[#FF1493]" style="font-size: 1.25rem;" stroke-width="1.5"></iconify-icon>
+              <div>
+                <p class="text-sm font-medium">Livraison rapide</p>
+                <p class="text-xs text-neutral-600">Préparation en 24h, 48h à domicile.</p>
+              </div>
+            </div>
+          </div>
+          <div class="rounded-2xl border border-neutral-200 bg-white p-5">
+            <div class="flex items-center gap-3">
+              <iconify-icon icon="ic:baseline-rotate-right" class="text-[#FF0000]" style="font-size: 1.25rem;" stroke-width="1.5"></iconify-icon>
+              <div>
+                <p class="text-sm font-medium">30 jours pour changer d’avis</p>
+                <p class="text-xs text-neutral-600">Échanges et retours simplifiés.</p>
+              </div>
+            </div>
+          </div>
+          <div class="rounded-2xl border border-neutral-200 bg-white p-5">
+            <div class="flex items-center gap-3">
+              <iconify-icon icon="solar:medal-star-linear" class="text-[#FF69B4]" style="font-size: 1.25rem;" stroke-width="1.5"></iconify-icon>
+              <div>
+                <p class="text-sm font-medium">Qualité vérifiée</p>
+                <p class="text-xs text-neutral-600">Contrôles rigoureux à chaque étape.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Avis -->
+      <section id="avis" class="relative">
+        <div class="absolute inset-0 -z-10">
+          <div class="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#FF1493]/40 to-transparent"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 py-12 md:py-16">
+          <div class="flex items-center justify-between">
+            <div>
+              <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight">Ils ont offert la peluche</h2>
+              <p class="mt-2 text-neutral-600">4,9/5 — avis vérifiés</p>
+            </div>
+            <div class="hidden md:flex items-center gap-1 text-[#FF1493]" aria-hidden="true">
+              <iconify-icon icon="solar:star-linear" style="font-size: 1.125rem;" stroke-width="1.5"></iconify-icon>
+              <iconify-icon icon="solar:star-linear" style="font-size: 1.125rem;" stroke-width="1.5"></iconify-icon>
+              <iconify-icon icon="solar:star-linear" style="font-size: 1.125rem;" stroke-width="1.5"></iconify-icon>
+              <iconify-icon icon="solar:star-linear" style="font-size: 1.125rem;" stroke-width="1.5"></iconify-icon>
+              <iconify-icon icon="solar:star-linear" style="font-size: 1.125rem;" stroke-width="1.5"></iconify-icon>
+            </div>
+          </div>
+
+          <div class="mt-8 grid md:grid-cols-3 gap-6">
+            <div class="rounded-2xl border border-neutral-200 bg-white p-6">
+              <div class="flex items-center gap-3">
+                <div class="h-10 w-10 rounded-full bg-gradient-to-br from-[#FF1493] to-[#FF69B4] text-white flex items-center justify-center text-sm font-medium tracking-tight">ML</div>
+                <div>
+                  <p class="text-sm font-medium">Mélanie L.</p>
+                  <p class="text-xs text-neutral-600">Acheté le 02/02</p>
+                </div>
+              </div>
+              <p class="mt-3 text-sm text-neutral-700">Un câlin en cadeau! Mon copain a adoré. La peluche est super douce et le petit cœur brodé fait la différence.</p>
+            </div>
+            <div class="rounded-2xl border border-neutral-200 bg-white p-6">
+              <div class="flex items-center gap-3">
+                <div class="h-10 w-10 rounded-full bg-gradient-to-br from-[#FF0000] to-[#DC143C] text-white flex items-center justify-center text-sm font-medium tracking-tight">AR</div>
+                <div>
+                  <p class="text-sm font-medium">Amine R.</p>
+                  <p class="text-xs text-neutral-600">Acheté le 29/01</p>
+                </div>
+              </div>
+              <p class="mt-3 text-sm text-neutral-700">Livraison rapide et super qualité. Ma chérie dort avec depuis—mission accomplie.</p>
+            </div>
+            <div class="rounded-2xl border border-neutral-200 bg-white p-6">
+              <div class="flex items-center gap-3">
+                <div class="h-10 w-10 rounded-full bg-gradient-to-br from-[#FF1493] to-[#FF0000] text-white flex items-center justify-center text-sm font-medium tracking-tight">CS</div>
+                <div>
+                  <p class="text-sm font-medium">Camille S.</p>
+                  <p class="text-xs text-neutral-600">Acheté le 31/01</p>
+                </div>
+              </div>
+              <p class="mt-3 text-sm text-neutral-700">Vraiment mignonne, la finition est top. Cadeau simple, mais plein d’émotion.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA final -->
+      <section id="cta" class="max-w-7xl mx-auto px-6 lg:px-8 py-12 md:py-16">
+        <div class="relative overflow-hidden rounded-3xl p-8 sm:p-10 bg-gradient-to-r from-[#FF0000] via-[#FF1493] to-[#FF69B4] text-white">
+          <div class="absolute -top-6 -right-6 h-40 w-40 rounded-full bg-white/10 blur-2xl"></div>
+          <div class="max-w-2xl">
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight">Offrez un moment inoubliable</h2>
+            <p class="mt-3 text-white/90">La peluche Saint‑Valentin, en édition limitée. Commandez maintenant pour la recevoir à temps.</p>
+          </div>
+          <div class="mt-6 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+            <a href="#offre" class="inline-flex items-center justify-center gap-2 rounded-full bg-white text-neutral-900 px-6 py-3 text-sm font-medium shadow-sm hover:shadow transition-all">
+              <iconify-icon icon="solar:bag-heart-linear" style="font-size: 1.125rem;" stroke-width="1.5"></iconify-icon>
+              Offrir la peluche — 15 000 FCFA
+            </a>
+            <div class="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs">
+              <iconify-icon icon="solar:calendar-linear" style="font-size: 1rem;" stroke-width="1.5"></iconify-icon>
+              Offre valable jusqu’au 14 février
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="relative mt-24">
+        <!-- Background image -->
+        <div class="absolute inset-0">
+          <img 
+            src="pel.png" 
+            alt="" 
+            class="w-full h-full object-cover"
+          />
+          <!-- Overlay -->
+          <div class="absolute inset-0 bg-gradient-to-t 
+            from-black/60 
+            via-black/40 
+            to-black/20">
+          </div>
+
+        </div>
+
+        <!-- Content -->
+        <div class="relative max-w-7xl mx-auto px-6 lg:px-8 py-16">
+          <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+
+            <!-- Brand -->
+            <div class="flex flex-col items-center md:items-start gap-3 text-center md:text-left">
+              <div class="flex items-center gap-2">
+                <img 
+                  src="logo.jpg"
+                  alt="Logo Amor Peluche"
+                  class="h-10 w-10 rounded-full object-cover"
+                />
+              </div>
+
+              <p class="text-sm text-neutral-900 max-w-xs">
+                Offrir plus qu’un cadeau.  
+                Transmettre une émotion qui reste.
+              </p>
+
+              <span class="text-xs text-pink-900">
+                © 2026 Amor — Tous droits réservés
+              </span>
+            </div>
+
+            <!-- Links -->
+            <div class="flex items-center gap-6 text-xs text-neutral-600">
+              <a href="#" class="hover:text-neutral-900 transition">Contact</a>
+              <a href="#" class="hover:text-neutral-900 transition">Mentions légales</a>
+              <a href="#" class="hover:text-neutral-900 transition">Confidentialité</a>
+            </div>
+
+          </div>
+        </div>
+      </footer>
+
+
+      <!-- Sticky mobile CTA -->
+      <div class="fixed inset-x-0 bottom-0 z-40 md:hidden border-t border-neutral-200 bg-white/95 backdrop-blur">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+          <div class="text-sm">
+            <div class="font-medium">Peluche Saint‑Valentin</div>
+            <div class="text-neutral-600">15 000 FCFA <span class="line-through text-neutral-400 ml-1">25 000 FCFA</span></div>
+          </div>
+          <a href="#offre" class="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#FF0000] via-[#FF1493] to-[#FF69B4] text-white px-5 py-2.5 text-sm font-medium shadow-sm">
+            <iconify-icon icon="solar:gift-linear" style="font-size: 1.125rem;" stroke-width="1.5"></iconify-icon>
+            Offrir
+          </a>
+        </div>
+      </div>
+
+      <!-- Modal -->
+      <div id="modal" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="absolute inset-0 bg-neutral-900/40 backdrop-blur-sm"></div>
+        <div class="relative mx-auto my-6 max-w-lg sm:my-10">
+          <div class="mx-4 rounded-2xl border border-neutral-200 bg-white shadow-lg">
+            <div class="flex items-center justify-between p-5 border-b border-neutral-200">
+              <h3 id="modal-title" class="text-lg font-semibold tracking-tight">Votre cadeau</h3>
+              <button id="close-modal" class="text-neutral-500 hover:text-neutral-900" aria-label="Fermer">
+                <iconify-icon icon="solar:close-circle-linear" style="font-size: 1.25rem;" stroke-width="1.5"></iconify-icon>
+              </button>
+            </div>
+            <div class="p-5 space-y-4">
+              <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+                <img class="h-24 w-24 sm:h-32 sm:w-32 mx-auto sm:mx-0" src="pel.png" alt="">
+                <div class="flex-1 text-center sm:text-left">
+                  <div class="text-sm font-medium">Sweet Heart Saint‑Valentin</div>
+                  <div class="text-xs text-neutral-600">Quantité: <span id="modal-qty">1</span></div>
+                </div>
+                <div class="text-base sm:text-sm font-semibold text-[#DC143C] text-center sm:text-right">
+                  <span id="modal-total">15 000 FCFA</span>
+                </div>
+              </div>
+              <div class="rounded-xl bg-[#FF1493]/5 border border-[#FF1493]/20 p-3 text-xs text-[#DC143C]">
+                <div class="flex items-center gap-2">
+                  <iconify-icon icon="solar:shield-check-linear" style="font-size: 1rem;" stroke-width="1.5"></iconify-icon>
+                  Paiement chiffré et sécurisé
+                </div>
+              </div>
+            </div>
+            <div class="p-5 border-t border-neutral-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+              <div class="text-xs text-pink-600 text-center sm:text-left">Livraison gratuite dès 2 peluches</div>
+              <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                <button id="continue" class="inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-white text-neutral-900 px-4 py-2 text-sm w-full sm:w-auto justify-center">
+                  Continuer
+                </button>
+                <a href="#" id="pay-whatsapp" class="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#FF0000] via-[#FF1493] to-[#FF69B4] text-white px-5 py-2.5 text-sm font-medium w-full sm:w-auto justify-center">
+                  <iconify-icon icon="solar:shield-check-linear" style="font-size: 1.125rem;" stroke-width="1.5"></iconify-icon>
+                  Procéder au paiement
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        document.addEventListener('DOMContentLoaded', function () {
+          const qtyInput = document.getElementById('qty');
+          const minusBtn = document.getElementById('minus');
+          const plusBtn = document.getElementById('plus');
+          const ctaOffer = document.getElementById('cta-offer');
+          const modal = document.getElementById('modal');
+          const closeModalBtn = document.getElementById('close-modal');
+          const continueBtn = document.getElementById('continue');
+          const overlay = modal.querySelector('.absolute.inset-0');
+          const modalQty = document.getElementById('modal-qty');
+          const modalTotal = document.getElementById('modal-total');
+          const countdownEl = document.getElementById('countdown');
+
+          const UNIT_PRICE = 15000;
+
+          function clampQty(v) {
+            const n = parseInt(v, 10);
+            if (Number.isNaN(n)) return 1;
+            return Math.min(99, Math.max(1, n));
+          }
+
+          function updateQtyButtons() {
+            const q = clampQty(qtyInput.value);
+            minusBtn.disabled = q <= 1;
+          }
+
+          function updateModalTotals() {
+            const q = clampQty(qtyInput.value);
+            modalQty.textContent = q;
+            modalTotal.textContent = (UNIT_PRICE * q) + 'FCFA';
+          }
+
+          plusBtn.addEventListener('click', () => {
+            qtyInput.value = clampQty(Number(qtyInput.value) + 1);
+            updateQtyButtons();
+            updateModalTotals();
+          });
+
+          minusBtn.addEventListener('click', () => {
+            qtyInput.value = clampQty(Number(qtyInput.value) - 1);
+            updateQtyButtons();
+            updateModalTotals();
+          });
+
+          function openModal() {
+            updateModalTotals();
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+          }
+
+          function closeModal() {
+            modal.classList.add('hidden');
+            document.body.style.overflow = '';
+          }
+
+          ctaOffer.addEventListener('click', (e) => {
+            e.preventDefault();
+            openModal();
+          });
+
+          function buildWhatsappMessage() {
+            const q = clampQty(qtyInput.value);
+            const total = UNIT_PRICE * q;
+
+            return `Bonjour 👋,
+            Je souhaite commander la peluche *Sweet Heart – Édition Saint-Valentin* 💝
+
+            • Quantité : ${q}
+            • Prix total : ${total} FCFA
+
+            Pouvez-vous me donner les modalités de paiement et de livraison ? Merci 🙏`;
+          }
+
+
+          function redirectToWhatsapp() {
+            const message = buildWhatsappMessage();
+            const encodedMessage = encodeURIComponent(message);
+            const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodedMessage}`;
+            window.open(url, "_blank");
+          }
+
+
+          closeModalBtn.addEventListener('click', closeModal);
+          continueBtn.addEventListener('click', closeModal);
+          overlay.addEventListener('click', closeModal);
+
+          const whatsappBtn = document.getElementById('pay-whatsapp');
+
+            whatsappBtn.addEventListener('click', (e) => {
+              e.preventDefault();
+              redirectToWhatsapp();
+          });
+
+          document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeModal();
+          });
+
+          updateQtyButtons();
+
+          function nextValentine() {
+            const now = new Date();
+            const year = now.getFullYear();
+            const targetThisYear = new Date(year, 1, 14, 23, 59, 59);
+            return now <= targetThisYear ? targetThisYear : new Date(year + 1, 1, 14, 23, 59, 59);
+          }
+
+          function pad(n) {
+            return n.toString().padStart(2, '0');
+          }
+
+          function startCountdown() {
+            const target = nextValentine();
+            function tick() {
+              const now = new Date();
+              let diff = Math.max(0, target - now);
+              const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+              diff -= days * 24 * 60 * 60 * 1000;
+              const hours = Math.floor(diff / (1000 * 60 * 60));
+              diff -= hours * 60 * 60 * 1000;
+              const mins = Math.floor(diff / (1000 * 60));
+              diff -= mins * 60 * 1000;
+              const secs = Math.floor(diff / 1000);
+              countdownEl.textContent = (days ? days + 'j ' : '') + pad(hours) + 'h ' + pad(mins) + 'm ' + pad(secs) + 's';
+            }
+            tick();
+            setInterval(tick, 1000);
+          }
+
+          startCountdown();
+        });
+      </script>
+
+    <script src="assets/js/hearts.js"></script>
+    <script src="assets/js/reveal.js"></script>
+    <script src="assets/js/music.js"></script>
+    <script src="assets/js/contact.js"></script>
+
+    <script>
+      const dynamicText = document.getElementById("dynamicText");
+
+      const messages = [
+        "Offrez-lui un câlin inoubliable...",
+        "Dites je t’aime sans mots, avec une peluche unique !",
+        "Chaque peluche est un moment de bonheur à partager.",
+        "Faites briller ses yeux ce 14 février !",
+        "Livraison rapide — il ne reste plus qu’à offrir !",
+        "Surprenez-la avec un geste tendre et mémorable.",
+        "La peluche qui parle le langage du cœur..."
+      ];
+
+      let index = 0;
+
+      function changeText() {
+        dynamicText.textContent = messages[index];
+        index = (index + 1) % messages.length; // boucle infinie
+      }
+
+      setInterval(changeText, 3000);
+    </script>
+
+
+  </body>
+</html>
